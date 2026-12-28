@@ -4,6 +4,9 @@ Orchestral playback rendered with MuseSounds in MuseScore Studio.
 Live percussion from Versilian Community Sample Library (CC0) and original Sound effects.
 https://github.com/sgossner/VCSL
 
+Gustav Mahler · Symphony No. 7, V. Rondo-Finale, figures 223–229. Adapted from Bote & Bock, Berlin, 1909, plate 16867, pp. 184–192. Checked against the separate percussion parts and Alfredo Casella’s four-hand reduction, Bote & Bock, 1910, plate 16869, pp. 112–115. Ends on the first cymbal clash.
+https://imslp.org/wiki/Symphony_No.7_(Mahler,_Gustav)
+
 Three.js
 
 The MIT License
