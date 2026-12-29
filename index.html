@@ -548,6 +548,149 @@ html:lang(zh-Hans) .cue-text small,html:lang(zh-Hans) #quickState{letter-spacing
  #menuQuick strong{font-size:16px}
 }
 
+
+/* The finale adds a third stave for the three independent church bells. */
+body[data-work=resurrection].paired:not(.easy){--staff:clamp(228px,34vh,355px)}
+body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) #keys{gap:clamp(3px,.7vw,12px);min-width:0}
+body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument{min-width:0;white-space:normal;text-align:center;font-size:clamp(10px,.82vw,13px)}
+body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:min(3vw,38px)}
+body[data-work=resurrection] .instrument:is([data-pitch="112"],[data-pitch="113"],[data-pitch="114"]) kbd{color:#ffd78b;border-color:#cdab6a}
+@media(max-width:1120px){
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) #keys{gap:3px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument{font-size:10px;gap:4px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:min(3.36vw,32px);height:26px}
+}
+@media(max-width:760px){
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:min(5.35vw,30px);font-size:12px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument span{font-size:clamp(8px,1.8vw,10px);line-height:1.02}
+}
+@media(max-width:570px) and (min-height:550px){
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]).paired{--bar:146px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) #keys{display:grid;grid-template-columns:repeat(8,1fr);row-gap:4px;height:91px}
+ body[data-work=resurrection]:not(.easy) #keys .instrument:nth-child(8){grid-column:1}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument{gap:3px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:32px;height:23px;font-size:13px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument span{font-size:10px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) footer{grid-template-rows:91px auto}
+}
+@media(max-height:620px){
+ body[data-work=resurrection].paired:not(.easy){--staff:clamp(188px,33vh,208px)}
+}
+
+
+#leaders{display:flex;gap:7px;align-items:center;color:#f2d098;min-height:38px;min-width:32px;justify-content:center}
+#leaders:hover{color:#fff2d6}
+#leaders span{font-size:13px;max-width:8.7vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#players{width:min(460px,94vw);padding:0;overflow:auto;overscroll-behavior:contain;border-color:#d8ba8187;background:radial-gradient(ellipse at 8% 0,#49332070,transparent 65%),linear-gradient(146deg,#281e17,#181514 80%)}
+#players::backdrop{background:#090604b3;backdrop-filter:blur(7px)}
+#players.standings{width:min(590px,95vw)}
+#leaveDesk{position:absolute;right:13px;top:12px;width:33px;height:33px;color:#dac7ab;z-index:5;border:1px solid #d2b78348;border-radius:50%;font-size:23px}
+#players .desk-page{padding:35px 31px 23px}
+.desk-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+#players h2{font:33px/1.2 Georgia,"Songti SC",serif;letter-spacing:-.8px;margin:8px 0 19px}
+.player-form{display:flex;flex-direction:column;gap:12px}
+.label-line{display:flex;align-items:center;justify-content:space-between}
+.label-line label{font-weight:500;font-size:14px;margin:0}
+#playerName{width:100%;min-height:48px;border:1px solid #bd995d99;border-radius:7px;color:#fff9e9;background:#130e09aa;font:18px/1.2 system-ui,sans-serif;padding:11px 13px;cursor:text;user-select:text}
+#playerName:focus{outline:2px solid #e9bf73b3;outline-offset:2px}
+#playerName::placeholder{color:#b9a88d}
+#players p{margin:0;color:#c9b9a6;font-size:13px;line-height:1.53}
+#players .player-error{color:#ffac9d}
+#players .player-error:empty{display:none}
+#players .gold{min-height:44px;margin:3px 0;font-weight:650}
+#players .tag{color:#baab98;font:11px/1.1 ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;letter-spacing:.2px}
+.as-guest{display:flex;justify-content:center;min-height:32px;width:100%;font-size:13px;color:#e6c999}
+.people,.board-data{overscroll-behavior:contain;overflow-y:auto;max-height:min(43dvh,410px);scrollbar-color:#96764155 transparent;scrollbar-width:thin}
+.people{padding:5px 0 15px}
+.user-line{justify-content:space-between;padding:13px 11px;gap:14px;border-bottom:1px solid #d2b7832e;width:100%;font-size:14px}
+.user-line b,.board-account b,.rank-name strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;font-weight:550}
+.user-line[aria-current=true]{background:#dbba7d1a;color:#ffd687;border-radius:6px}
+.score-select{background:#170f0a66;padding:14px;border-radius:7px;border:1px solid #efcb892e}
+.board-song{font:italic 19px/1.14 Georgia,serif;color:#f9dfba;margin-bottom:12px}
+.board-filter,.board-account,.post-run{display:flex;align-items:center;gap:7px}
+.board-filter button{font:500 12px/1.15 system-ui;border-radius:5px;padding:8px 10px;background:#372c22;color:#dcc7a9}
+.board-filter button[aria-pressed=true]{background:#e9c486;color:#23180c}
+.board-filter strong{margin-left:auto;text-align:right;color:#e3c08a;font-size:12px}
+.board-account{padding:16px 1px;gap:8px;font-size:14px}
+.board-account .tag{flex:none}
+.minor{color:#f0cc8e;font-size:13px;min-height:26px;text-decoration:underline;text-underline-offset:4px;flex:none}
+.board-account .minor{margin-left:auto}
+#players .board-status{min-height:24px;color:#d6c6af;margin:8px 0}
+#players .board-status .minor{margin-left:8px;display:inline-flex}
+#players .post-run{border-block:1px solid #efcb8930;padding:10px 0;flex-wrap:wrap;justify-content:space-between}
+.post-run small{color:#bfb09c;flex-basis:100%;font:12px/1.35 system-ui,sans-serif;letter-spacing:0}
+.post-run strong{font:20px Georgia,serif}
+#players .post-run .gold{min-height:34px;width:auto;margin:0;display:inline-flex;padding:7px 14px}
+#players .post-run .gold:disabled{opacity:.45;cursor:default}
+.empty-board{text-align:center;color:#ddc6a4;font:italic 17px/1.25 Georgia,serif;background:#0f0d0a45;border-radius:8px;padding:22px 5px}
+.board-row{display:grid;grid-template-columns:minmax(23px,9fr) minmax(0,48fr) 14fr 25fr;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid #ffe7bd1a;font-size:14px;font-variant-numeric:tabular-nums}
+.board-row>span:nth-child(3){text-align:center;color:#ead1ac}
+.board-row>span:last-child{text-align:right}
+.rank-name{min-width:0;display:flex;gap:5px;flex-direction:column}
+.board-row.first{color:#ffdd97}
+.board-row.mine{border-radius:4px;box-shadow:inset 3px 0 #efc97e;background:#f8cc7517}
+.board-head{position:sticky;top:0;z-index:1;background:#231c18;color:#c0a37b;text-transform:uppercase;font-size:10px;letter-spacing:1px}
+.leaderboard-report{color:#f5d8a5;justify-content:center;gap:8px;margin:5px 0}
+@media(max-width:1120px){#leaders span{display:none}#totals{gap:10px}}
+@media(max-width:685px){
+  #totals{gap:6px}#leaders{min-width:24px}#leaders svg{width:19px}
+  #totals div+div{padding-left:6px}
+}
+@media(max-width:490px){
+  #players .desk-page{padding:28px 19px 17px}
+  #players h2{font-size:27px;padding-right:6px}
+  #players .gold{min-height:41px}
+  .board-row{font-size:12px;gap:4px;padding:10px 6px}
+  .board-head{font-size:9px}
+  .board-filter button{font-size:11px;padding:7px}
+  .board-filter strong,.minor{font-size:11px}
+  .score-select{padding:10px}
+  .board-filter{gap:5px}
+  #players .tag{font-size:10px}
+  .board-account{font-size:13px;gap:5px}
+  .post-run strong{font-size:17px}
+  #players .post-run .gold{font-size:13px}
+}
+@media(max-width:410px){#totals>div:first-of-type{display:none}#totals div+div{padding-left:3px;border-left:none}}
+@media(max-height:540px){#players .desk-page{padding-top:21px}#players h2{font-size:25px;margin-bottom:12px}.player-form{gap:7px}}
+
+
+#players .scope{display:flex;margin:-7px 0 10px auto;font-size:12px}
+#players button[hidden],#players .post-run[hidden]{display:none}
+#players :focus-visible{outline:2px solid #f2cb87;outline-offset:2px}
+#players input::selection{color:#21170e;background:#e4ba7f}
+.player-form,.player-form input{user-select:text;-webkit-user-select:text}
+#players .desk-label{padding-right:38px}
+#players h2{text-wrap:balance}
+
+
+#boardWork{display:block;width:100%;text-overflow:ellipsis;background:#2a211a;border-color:#d9ba7a40;color:#ffe2ba;font:18px/1.3 Georgia,serif;margin-bottom:11px;min-height:38px}
+.board-filter{flex-wrap:wrap}
+.board-settings{margin-left:auto;display:flex;gap:9px;align-items:center}
+.board-settings select{font-size:12px;background:#332a22;color:#ffd597;padding:5px 8px;min-height:30px}
+.remove-run{display:flex;justify-content:flex-end;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;color:#d3bea0}
+.remove-run:not(:empty){padding-top:10px}
+.remove-run .minor{font-size:12px}
+.remove-run .minor:disabled{opacity:.55}
+@media (max-width:490px){
+  #boardWork{font-size:16px;margin-bottom:8px}
+  .board-settings{gap:6px}
+  .board-settings select{padding:4px;font-size:11px}
+}
+@media (max-width:425px){
+  .board-filter{display:grid;grid-template-columns:1fr 1fr}
+  .board-settings{grid-column:1/-1;margin-left:0;display:grid;grid-template-columns:1fr 1fr}
+  .board-settings strong{margin:auto}
+  .board-settings select{text-align:center}
+}
+
+#players .post-run .personal-result{display:grid;min-width:0;gap:4px;overflow-wrap:anywhere}
+#players .post-run .personal-result strong{font-variant-numeric:tabular-nums;color:#ffe1ac}
+#players .post-run .comparison{font-size:12px;color:#d5c9ad}
+#players .share-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+#players .share-link{width:100%;padding:7px;border-radius:4px;background:#18130e;border:1px solid #c4ae82;color:#fff0d8;user-select:text;-webkit-user-select:text}
+#players .board-status{display:flex;align-items:center;justify-content:space-between;gap:5px}
+@media(max-width:430px){#players .share-actions{width:100%;justify-content:space-between}}
 </style><script>document.documentElement.lang=(()=>{function isSimplified(tag){
   const locale=String(tag??'').replaceAll('_','-')
   try{
@@ -569,7 +712,7 @@ function resolveLanguage(pref=preferredLanguage()){
   const primary=navigator.languages?.[0]||navigator.language
   return isSimplified(primary)?'zh-Hans':'en'
 }
-return resolveLanguage()})()</script><meta name="description" content="Play the percussion from the back of an orchestra. Follow a scrolling score in nine works by Bruckner, Mahler, Strauss, Ravel, Grieg, Holst and Tchaikovsky."><link rel="icon" href="icon.svg"><link rel="license" href="credits.txt"><link rel="preload" href="percussion-675ff08b1c.bin" as="fetch" crossorigin><link rel="preload" href="bravura-cdf0f893ee.otf" as="font" type="font/otf" crossorigin></head>
+return resolveLanguage()})()</script><meta name="description" content="Play the percussion from the back of an orchestra. Follow a scrolling score in eleven selections by Bruckner, Mahler, Strauss, Ravel, Grieg, Holst, Tchaikovsky and Wagner."><link rel="icon" href="icon.svg"><link rel="license" href="credits.txt"><link rel="preload" href="percussion-675ff08b1c.bin" as="fetch" crossorigin><link rel="preload" href="bravura-cdf0f893ee.otf" as="font" type="font/otf" crossorigin></head>
 <body>
 <main>
  <section id="theatre">
@@ -589,7 +732,7 @@ return resolveLanguage()})()</script><meta name="description" content="Play the 
       <span class="program-meta"><span class="composer">ANTON BRUCKNER</span><span id="quickState" hidden></span><span id="rating"></span><span id="assistBadge" hidden>Easy</span></span>
       <span class="work"><span id="piece">Symphony No. 8</span> <i id="movement">· IV. Finale · Coda</i><svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m1 1.5 5 5 5-5"/></svg></span>
     </button>
-    <div id="totals"><div><small>STREAK</small><b id="streak">0</b></div><div><small>SCORE</small><b id="points">0</b></div></div>
+    <div id="totals"><button id="leaders" aria-label="Global leaderboard" aria-haspopup="dialog"></button><div><small>STREAK</small><b id="streak">0</b></div><div><small>SCORE</small><b id="points">0</b></div></div>
   </header>
   <button id="maestro" aria-label="Toggle conductor close-up (C)" title="Conductor close-up · C"><span id="meter"></span><span id="temper" role="meter" aria-label="Conductor temper" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span>Temper <b id="mood">Calm</b></span><i></i></span><i id="beatline"></i></button>
   <div id="rebuke" hidden></div>
@@ -620,6 +763,7 @@ return resolveLanguage()})()</script><meta name="description" content="Play the 
  <div id="fall" aria-hidden="true"></div>
 </main>
 <dialog id="panel"><button id="close" class="icon" aria-label="Close">×</button><div id="body"></div></dialog>
+<dialog id="players" aria-labelledby="desk-title"></dialog>
 <noscript>Enable JavaScript to play.</noscript>
 <script>(function launchGame(bundle,font,assets){
   const loading=document.querySelector('#loading')
@@ -690,4 +834,4 @@ return resolveLanguage()})()</script><meta name="description" content="Play the 
     reload.onclick=()=>location.reload()
     loading.replaceChildren(reload)
   })
-})("back-row-38c96b3d14.js","bravura-cdf0f893ee.otf",{"coda-59721b1ec5.mp3":3081403,"mahler1-60b8988d8f.mp3":1569226,"mahler2-60a350815d.mp3":1690852,"rondo-3ebdc3aa64.mp3":2135352,"ii-a-100-777d867bf7.mp3":7574673,"ii-b-100-8ba68ed196.mp3":4605491,"ii-c-100-de9f1c7c44.mp3":7624201,"strauss-a4267bace0.mp3":5849964,"bolero-1-25bf93f62f.mp3":5593546,"bolero-2-ae8b2b4e08.mp3":5473801,"bolero-3-6043da755e.mp3":5473801,"bolero-4-35cafb4238.mp3":4153468,"grieg-255fdba3a4.mp3":3246915,"cannon-232253bd7a.mp3":4860028,"mars-1-1024ebfe93.mp3":3099584,"mars-2-8b89bc58d5.mp3":3651290,"mars-3-34386935d8.mp3":4207385,"percussion-675ff08b1c.bin":3491372,"bravura-cdf0f893ee.otf":889228})</script></body></html>
+})("back-row-47c6ab2bdc.js","bravura-cdf0f893ee.otf",{"coda-59721b1ec5.mp3":3081403,"mahler1-60b8988d8f.mp3":1569226,"mahler2-60a350815d.mp3":1690852,"rondo-3ebdc3aa64.mp3":2135352,"ii-a-100-777d867bf7.mp3":7574673,"ii-b-100-8ba68ed196.mp3":4605491,"ii-c-100-de9f1c7c44.mp3":7624201,"strauss-a4267bace0.mp3":5849964,"bolero-1-25bf93f62f.mp3":5593546,"bolero-2-ae8b2b4e08.mp3":5473801,"bolero-3-6043da755e.mp3":5473801,"bolero-4-35cafb4238.mp3":4153468,"grieg-255fdba3a4.mp3":3246915,"cannon-232253bd7a.mp3":4860028,"mars-1-1024ebfe93.mp3":3099584,"mars-2-8b89bc58d5.mp3":3651290,"mars-3-34386935d8.mp3":4207385,"resurrection-fe5cac7edd.mp3":3475120,"fafner-1-192d260334.mp3":2640038,"fafner-2-7e87917280.mp3":3354748,"fafner-3-63bca0c6f8.mp3":2394278,"percussion-675ff08b1c.bin":3491372,"bravura-cdf0f893ee.otf":889228})</script></body></html>

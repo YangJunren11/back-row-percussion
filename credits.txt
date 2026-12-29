@@ -1,6 +1,6 @@
 Back Row · Orchestral Percussion
 
-Orchestral arrangements rendered in MuseScore Studio with MuseSounds. Mars uses MS Basic for the pipe organ. Some instrumental doublings are condensed.
+Orchestral arrangements rendered in MuseScore Studio with MuseSounds. Mars and Mahler 2 use MS Basic for the pipe organ. The voices use Muse Choir without lyrics. Some instrumental doublings are condensed.
 Live percussion from Versilian Community Sample Library (CC0), original synthesis and original Sound effects including the three church bells.
 https://github.com/sgossner/VCSL
 
@@ -20,6 +20,12 @@ Maurice Ravel · Boléro. Durand 1929.
 
 Gustav Mahler · Symphony No. 7, V. Rondo-Finale, figures 223–229. Adapted from Bote & Bock, Berlin, 1909, plate 16867, pp. 184–192. Checked against the separate percussion parts and Alfredo Casella’s four-hand reduction, Bote & Bock, 1910, plate 16869, pp. 112–115. Ends on the first cymbal clash.
 https://imslp.org/wiki/Symphony_No.7_(Mahler,_Gustav)
+
+Gustav Mahler · Symphony No. 2. Finale, rehearsal 48 to the end. Hofmeister, Leipzig, 1897, pp. 204–209. Checked against the separate parts and Hermann Behn’s two-piano reduction.
+https://imslp.org/wiki/Symphony_No.2_(Mahler,_Gustav)
+
+Richard Wagner · Siegfried, WWV 86C, Act II, scene 2. The death of Fafner. Schott, Mainz, 1876, plate 21544, pp. 223–234. Also consulted the percussion parts and Karl Klindworth’s vocal score.
+https://imslp.org/wiki/Siegfried,_WWV_86C_(Wagner,_Richard)
 
 Three.js
 
