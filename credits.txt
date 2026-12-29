@@ -1,8 +1,22 @@
 Back Row · Orchestral Percussion
 
-Orchestral playback rendered with MuseSounds in MuseScore Studio.
-Live percussion from Versilian Community Sample Library (CC0) and original Sound effects.
+Orchestral arrangements rendered in MuseScore Studio with MuseSounds. Mars uses MS Basic for the pipe organ. Some instrumental doublings are condensed.
+Live percussion from Versilian Community Sample Library (CC0), original synthesis and original Sound effects including the three church bells.
 https://github.com/sgossner/VCSL
+
+Edvard Grieg · In the Hall of the Mountain King. Peer Gynt Suite No. 1, IV. Peters 1888, plate 7188, pp. 24–39. Checked against the separate parts and Grieg’s piano four hands reduction.
+https://imslp.org/wiki/Peer_Gynt_Suite_No.1,_Op.46_(Grieg,_Edvard)
+
+Gustav Holst · Mars, the Bringer of War. The Planets, I. Goodwin & Tabb, London, 1921, pp. 1–31. Checked against the percussion parts and the autograph for two pianos.
+https://imslp.org/wiki/The_Planets,_Op.32_(Holst,_Gustav)
+
+Pyotr Ilyich Tchaikovsky · 1812 Overture. Coda, bars 324–422. Jurgenson 1882, plates 4592 and 4594, with the separate percussion parts, Breitkopf & Härtel 2710.
+https://imslp.org/wiki/1812_Overture,_Op.49_(Tchaikovsky,_Pyotr)
+
+Anton Bruckner · Symphony No. 8. Scherzo and Trio, supplied 1887 score. Finale coda, Schlesinger 1892.
+Gustav Mahler · Symphony No. 6, finale hammer passages. Kahnt 1906.
+Richard Strauss · Don Quixote, Variation X. Aibl 1898.
+Maurice Ravel · Boléro. Durand 1929.
 
 Gustav Mahler · Symphony No. 7, V. Rondo-Finale, figures 223–229. Adapted from Bote & Bock, Berlin, 1909, plate 16867, pp. 184–192. Checked against the separate percussion parts and Alfredo Casella’s four-hand reduction, Bote & Bock, 1910, plate 16869, pp. 112–115. Ends on the first cymbal clash.
 https://imslp.org/wiki/Symphony_No.7_(Mahler,_Gustav)
