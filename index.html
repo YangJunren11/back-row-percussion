@@ -578,6 +578,38 @@ body[data-work=resurrection] .instrument:is([data-pitch="112"],[data-pitch="113"
 }
 
 
+/* A fixed title and action area leave the actual work list scrollable,
+   including when a larger font changes the number of lines in a title. */
+dialog.library{height:min(94dvh,802px);overflow:hidden}
+.library #body{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.library .catalogue{height:auto;max-height:none;min-height:0}
+@media(min-width:686px){.library .catalogue{grid-template-rows:minmax(0,1fr)}}
+.works-list{min-height:0;overflow:hidden;padding-bottom:0}
+.works-list>.modes{flex:none}
+.entries{flex:1 1 0;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-color:#ae8959 #211b17;scrollbar-width:thin;padding-right:3px;touch-action:pan-y}
+.entries .entry{touch-action:pan-y;scroll-margin-block:3px}
+.entries:focus-visible,.entries .entry:focus-visible{outline:1px solid var(--gold);outline-offset:-2px;border-radius:5px}
+.entries::-webkit-scrollbar{width:6px}
+.entries::-webkit-scrollbar-thumb{background:#ae8959;border-radius:6px}
+.by-stars b{font-size:14px;font-weight:500;vertical-align:baseline}
+.browse{flex:none;border-top:var(--rule);display:flex;align-items:center;justify-content:end;gap:3px;padding:4px 0}
+.browse .range{font-size:12px;letter-spacing:1px;font-variant-numeric:tabular-nums;color:#d7c5aa;margin-right:8px}
+.browse button{width:35px;height:29px;display:grid;place-items:center;border-radius:5px;color:var(--gold)}
+.browse button:not(:disabled):hover{background:#f2d9b213}
+.browse button:disabled{opacity:.28;cursor:default}
+.browse svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:685px){.library .catalogue{grid-template-rows:minmax(0,1fr) auto}.browse{padding-block:0}}
+@media(max-height:540px){.browse{padding:0}.browse button{height:24px}}
+@media(max-height:450px) and (max-width:685px){
+ .library .catalogue{grid-template-columns:minmax(0,1fr) minmax(220px,.94fr);grid-template-rows:minmax(0,1fr)}
+ .on-stand{max-height:none;display:flex;gap:4px;padding:6px 9px}
+ .on-stand .location,.on-stand label:has(#rate){display:flex;flex-wrap:wrap;gap:2px}
+ .library .folio.modes>span{display:none}
+ .modes .selector button{font-size:11px;padding:6px}
+ .entry .index{display:none}.entries .entry{grid-template-columns:minmax(0,1fr) auto}
+ .on-stand .decision{bottom:-6px;padding:5px 0;background:#181513}
+}
+
 #leaders{display:flex;gap:7px;align-items:center;color:#f2d098;min-height:38px;min-width:32px;justify-content:center}
 #leaders:hover{color:#fff2d6}
 #leaders span{font-size:13px;max-width:8.7vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
@@ -723,7 +755,7 @@ function resolveLanguage(pref=preferredLanguage()){
   const primary=navigator.languages?.[0]||navigator.language
   return isSimplified(primary)?'zh-Hans':'en'
 }
-return resolveLanguage()})()</script><meta name="description" content="Play the percussion from the back of an orchestra. Follow a scrolling score in eleven selections by Bruckner, Mahler, Strauss, Ravel, Grieg, Holst, Tchaikovsky and Wagner."><link rel="icon" href="icon.svg"><link rel="license" href="credits.txt"><link rel="preload" href="percussion-675ff08b1c.bin" as="fetch" crossorigin><link rel="preload" href="bravura-cdf0f893ee.otf" as="font" type="font/otf" crossorigin></head>
+return resolveLanguage()})()</script><meta name="description" content="Play the percussion from the back of an orchestra. Follow a scrolling score in thirteen selections by Bruckner, Mahler, Strauss, Ravel, Grieg, Holst, Tchaikovsky, Wagner and Beethoven."><link rel="icon" href="icon.svg"><link rel="license" href="credits.txt"><link rel="preload" href="percussion-675ff08b1c.bin" as="fetch" crossorigin><link rel="preload" href="bravura-cdf0f893ee.otf" as="font" type="font/otf" crossorigin></head>
 <body>
 <main>
  <section id="theatre">
@@ -845,4 +877,4 @@ return resolveLanguage()})()</script><meta name="description" content="Play the 
     reload.onclick=()=>location.reload()
     loading.replaceChildren(reload)
   })
-})("back-row-c392942a84.js","bravura-cdf0f893ee.otf",{"coda-59721b1ec5.mp3":3081403,"mahler1-60b8988d8f.mp3":1569226,"mahler2-60a350815d.mp3":1690852,"rondo-3ebdc3aa64.mp3":2135352,"ii-a-100-777d867bf7.mp3":7574673,"ii-b-100-8ba68ed196.mp3":4605491,"ii-c-100-de9f1c7c44.mp3":7624201,"strauss-a4267bace0.mp3":5849964,"bolero-1-25bf93f62f.mp3":5593546,"bolero-2-ae8b2b4e08.mp3":5473801,"bolero-3-6043da755e.mp3":5473801,"bolero-4-35cafb4238.mp3":4153468,"grieg-255fdba3a4.mp3":3246915,"cannon-232253bd7a.mp3":4860028,"mars-1-1024ebfe93.mp3":3099584,"mars-2-8b89bc58d5.mp3":3651290,"mars-3-34386935d8.mp3":4207385,"resurrection-fe5cac7edd.mp3":3475120,"fafner-1-192d260334.mp3":2640038,"fafner-2-7e87917280.mp3":3354748,"fafner-3-63bca0c6f8.mp3":2394278,"percussion-675ff08b1c.bin":3491372,"bravura-cdf0f893ee.otf":889228})</script></body></html>
+})("back-row-c8f071fd65.js","bravura-cdf0f893ee.otf",{"coda-59721b1ec5.mp3":3081403,"mahler1-60b8988d8f.mp3":1569226,"mahler2-60a350815d.mp3":1690852,"rondo-3ebdc3aa64.mp3":2135352,"ii-a-100-777d867bf7.mp3":7574673,"ii-b-100-8ba68ed196.mp3":4605491,"ii-c-100-de9f1c7c44.mp3":7624201,"strauss-a4267bace0.mp3":5849964,"bolero-1-25bf93f62f.mp3":5593546,"bolero-2-ae8b2b4e08.mp3":5473801,"bolero-3-6043da755e.mp3":5473801,"bolero-4-35cafb4238.mp3":4153468,"grieg-255fdba3a4.mp3":3246915,"cannon-232253bd7a.mp3":4860028,"mars-1-1024ebfe93.mp3":3099584,"mars-2-8b89bc58d5.mp3":3651290,"mars-3-34386935d8.mp3":4207385,"resurrection-fe5cac7edd.mp3":3475120,"fafner-1-192d260334.mp3":2640038,"fafner-2-7e87917280.mp3":3354748,"fafner-3-63bca0c6f8.mp3":2394278,"alpine-c27004dd42.mp3":5652479,"beethoven-1541b447a6.mp3":2959150,"percussion-675ff08b1c.bin":3491372,"bravura-cdf0f893ee.otf":889228})</script></body></html>

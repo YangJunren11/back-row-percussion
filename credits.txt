@@ -27,6 +27,12 @@ https://imslp.org/wiki/Symphony_No.2_(Mahler,_Gustav)
 Richard Wagner · Siegfried, WWV 86C, Act II, scene 2. The death of Fafner. Schott, Mainz, 1876, plate 21544, pp. 223–234. Also consulted the percussion parts and Karl Klindworth’s vocal score.
 https://imslp.org/wiki/Siegfried,_WWV_86C_(Wagner,_Richard)
 
+Richard Strauss · An Alpine Symphony, Op. 64. At the Summit through the arrival of Vision. Leuckart, 1915, plate 7529, pp. 80–89. Also consulted the separate parts, plate 7530, and Otto Singer’s piano reduction, plate 7532.
+https://imslp.org/wiki/Eine_Alpensinfonie,_Op.64_(Strauss,_Richard)
+
+Ludwig van Beethoven · Symphony No. 7 in A major, Op. 92, IV. Allegro con brio. Rehearsal H to the end. Breitkopf & Härtel, 1863, plate B.7, pp. 85–92, with the separate timpani part.
+https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)
+
 Three.js
 
 The MIT License
