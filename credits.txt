@@ -33,6 +33,36 @@ https://imslp.org/wiki/Eine_Alpensinfonie,_Op.64_(Strauss,_Richard)
 Ludwig van Beethoven · Symphony No. 7 in A major, Op. 92, IV. Allegro con brio. Rehearsal H to the end. Breitkopf & Härtel, 1863, plate B.7, pp. 85–92, with the separate timpani part.
 https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)
 
+George Frideric Handel · Music for the Royal Fireworks, HWV 351, IV. La Réjouissance. Chrysander 1886, H.W. 47, pp. 124–125. Checked against the 1749 autograph and Walsh parts, and the Samuel Arnold full score.
+https://imslp.org/wiki/Special:ImagefromIndex/24009
+
+Joseph Haydn · Symphony No. 100 in G major, II. Allegretto, bars 131–186. Breitkopf & Härtel 1857, plate 9507, pp. 43–51. Checked against the Pleyel and Peters editions and Enke’s four-hand arrangement.
+https://imslp.org/wiki/Special:ImagefromIndex/546542
+
+Hector Berlioz · Symphonie fantastique, IV. March to the Scaffold, bars 114–178. Breitkopf & Härtel 1900, plate H.B. 1, with the orchestral parts and Charles Bannelier’s piano reduction.
+https://imslp.org/wiki/Special:ImagefromIndex/24830
+
+Pyotr Ilyich Tchaikovsky · The Nutcracker Suite, IIc. Trepak. Jurgenson 1892, plate 17668, pp. 55–64. Checked against Breitkopf & Härtel parts and Eduard Langer’s four-hand reduction, plate 17670.
+https://imslp.org/wiki/Special:ImagefromIndex/231707
+
+Claude Debussy · La mer, III. Dialogue du vent et de la mer, one bar before 58 to the end. Durand 1909, plates 6532 and 6838, checked against the Durand parts and André Caplet’s two-piano transcription.
+https://imslp.org/wiki/Special:ImagefromIndex/15420
+
+Wolfgang Amadeus Mozart · Die Entführung aus dem Serail, K. 384. Overture, complete first Presto through bar 118. Breitkopf & Härtel 1882, plate W.A.M. 384. Checked against the Wiener Philharmonischer Verlag score and Metzdorff’s piano reduction.
+https://imslp.org/wiki/Special:ImagefromIndex/363826
+
+Georges Bizet · Carmen. Prelude to Act I, the opening Allegro giocoso. Choudens, plate 9028, and the 1875 piano reduction.
+https://imslp.org/wiki/Special:ImagefromIndex/517384
+
+Nikolai Rimsky-Korsakov · Capriccio espagnol, Op. 34. I. Alborada. Belaieff, 1888, plate 97. Eulenburg reprint, plate E.E. 6451, pages 1–10.
+https://imslp.org/wiki/Special:ImagefromIndex/503899
+
+Antonín Dvořák · Symphony No. 9, From the New World. IV. Allegro con fuoco, rehearsal 12 through the final chord. Simrock 1894, plates 10139 and 10140.
+https://imslp.org/wiki/Symphony_No.9,_Op.95_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)
+
+Single tambourine hits and roll, glockenspiel bars and separate suspended cymbal strikes from the Versilian Community Sample Library (CC0).
+https://github.com/sgossner/VCSL
+
 Three.js
 
 The MIT License

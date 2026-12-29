@@ -258,6 +258,7 @@ header{height:var(--head);padding-inline:var(--gutter);background:linear-gradien
 .stars,#rating{display:inline-flex;align-items:center;gap:2px;white-space:nowrap}
 .stars i{height:13px;width:13px;display:inline-flex;color:#f4c573}
 .stars svg{height:100%;width:100%}.stars .lit{fill:currentColor}.stars .unlit{fill:none;opacity:.5}
+.stars .lit:nth-child(6){color:#ff995d;filter:drop-shadow(0 0 3px #ff9b453e)}
 #assistBadge{font-size:10px;color:#ffdf9e;letter-spacing:1px;text-transform:uppercase}
 #totals{gap:20px}
 #totals div{gap:3px;min-width:60px}
@@ -550,31 +551,31 @@ html:lang(zh-Hans) .cue-text small,html:lang(zh-Hans) #quickState{letter-spacing
 
 
 /* The finale adds a third stave for the three independent church bells. */
-body[data-work=resurrection].paired:not(.easy){--staff:clamp(228px,34vh,355px)}
-body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) #keys{gap:clamp(3px,.7vw,12px);min-width:0}
-body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument{min-width:0;white-space:normal;text-align:center;font-size:clamp(10px,.82vw,13px)}
-body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:min(3vw,38px)}
+body:is([data-work=resurrection],[data-work=mer],[data-work=alborada]).paired:not(.easy){--staff:clamp(228px,34vh,355px)}
+body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) #keys{gap:clamp(3px,.7vw,12px);min-width:0}
+body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument{min-width:0;white-space:normal;text-align:center;font-size:clamp(10px,.82vw,13px)}
+body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument kbd{width:min(3vw,38px)}
 body[data-work=resurrection] .instrument:is([data-pitch="112"],[data-pitch="113"],[data-pitch="114"]) kbd{color:#ffd78b;border-color:#cdab6a}
 @media(max-width:1120px){
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) #keys{gap:3px}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument{font-size:10px;gap:4px}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:min(3.36vw,32px);height:26px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) #keys{gap:3px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument{font-size:10px;gap:4px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument kbd{width:min(3.36vw,32px);height:26px}
 }
 @media(max-width:760px){
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:min(5.35vw,30px);font-size:12px}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument span{font-size:clamp(8px,1.8vw,10px);line-height:1.02}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument kbd{width:min(5.35vw,30px);font-size:12px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument span{font-size:clamp(8px,1.8vw,10px);line-height:1.02}
 }
 @media(max-width:570px) and (min-height:550px){
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]).paired{--bar:146px}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) #keys{display:grid;grid-template-columns:repeat(8,1fr);row-gap:4px;height:91px}
- body[data-work=resurrection]:not(.easy) #keys .instrument:nth-child(8){grid-column:1}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument{gap:3px}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument kbd{width:32px;height:23px;font-size:13px}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) .instrument span{font-size:10px}
- body:is([data-work=resurrection]:not(.easy),[data-work=fafner]) footer{grid-template-rows:91px auto}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)).paired{--bar:146px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) #keys{display:grid;grid-template-columns:repeat(8,1fr);row-gap:4px;height:91px}
+ body:is([data-work=resurrection],[data-work=mer]:not(.xeasy)):not(.easy) #keys .instrument:nth-child(8){grid-column:1}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument{gap:3px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument kbd{width:32px;height:23px;font-size:13px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) .instrument span{font-size:10px}
+ body:is([data-work=resurrection]:not(.easy),[data-work=fafner],[data-work=mer]:not(.xeasy)) footer{grid-template-rows:91px auto}
 }
 @media(max-height:620px){
- body[data-work=resurrection].paired:not(.easy){--staff:clamp(188px,33vh,208px)}
+ body:is([data-work=resurrection],[data-work=mer],[data-work=alborada]).paired:not(.easy){--staff:clamp(188px,33vh,208px)}
 }
 
 
@@ -609,6 +610,30 @@ dialog.library{height:min(94dvh,802px);overflow:hidden}
  .entry .index{display:none}.entries .entry{grid-template-columns:minmax(0,1fr) auto}
  .on-stand .decision{bottom:-6px;padding:5px 0;background:#181513}
 }
+/* The upper keyboard row plays the eight inscribed glockenspiel bars. */
+body[data-work=mer]:not(.xeasy) .instrument[data-pitch^="12"] kbd{color:#ffe2a0;border-color:#c5995a}
+body[data-work=mer]:not(.xeasy) .instrument.active[data-pitch^="12"] kbd{color:#37251b}
+@media(max-width:570px) and (min-height:550px){
+  body[data-work=mer]:not(.xeasy).easy #keys .instrument:nth-child(4){grid-column:1}
+}
+.play-mode>div:has([data-assist="2"]){flex-wrap:wrap;row-gap:4px}
+.play-mode .selector:has([data-assist="2"]) button{padding-inline:8px}
+#difficulty button[hidden]{display:none}
+@media(max-width:560px){
+ .play-mode .selector:has([data-assist="2"]) button{padding-inline:6px}
+}
+#realistic{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;width:100%;color:#f2e5d2;text-align:left;font-size:14px;border-top:var(--rule);border-radius:0}
+#realistic small{letter-spacing:0;display:block;margin-top:3px;color:#c2ae95;font:12px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#realistic i{width:35px;height:20px;border:1px solid #826c51;border-radius:99px;background:#3b2d21;padding:3px;display:flex;align-items:center;flex:none}
+#realistic i:after{display:block;content:"";width:12px;height:12px;border-radius:100%;background:#d8c9b3;transition:transform .14s ease}
+#realistic[aria-checked=true] i{background:#f0c577;border-color:#f0c577}
+#realistic[aria-checked=true] i:after{background:#392318;transform:translateX(15px)}
+@media(max-height:765px),(max-width:685px){
+ #realistic{padding:6px 0;font-size:12px}
+ #realistic small{display:inline;margin-left:9px;font-size:11px}
+}
+@media(max-width:685px){#realistic{border-top:0;padding-block:1px}}
+@media(prefers-reduced-motion:reduce){#realistic i:after{transition:none}}
 
 #leaders{display:flex;gap:7px;align-items:center;color:#f2d098;min-height:38px;min-width:32px;justify-content:center}
 #leaders:hover{color:#fff2d6}
@@ -755,7 +780,7 @@ function resolveLanguage(pref=preferredLanguage()){
   const primary=navigator.languages?.[0]||navigator.language
   return isSimplified(primary)?'zh-Hans':'en'
 }
-return resolveLanguage()})()</script><meta name="description" content="Play the percussion from the back of an orchestra. Follow a scrolling score in thirteen selections by Bruckner, Mahler, Strauss, Ravel, Grieg, Holst, Tchaikovsky, Wagner and Beethoven."><link rel="icon" href="icon.svg"><link rel="license" href="credits.txt"><link rel="preload" href="percussion-675ff08b1c.bin" as="fetch" crossorigin><link rel="preload" href="bravura-cdf0f893ee.otf" as="font" type="font/otf" crossorigin></head>
+return resolveLanguage()})()</script><meta name="description" content="Play live percussion from an orchestra’s back row. Read a scrolling score, follow the conductor and tackle excerpts from Handel’s Royal Fireworks to Debussy’s La mer."><link rel="icon" href="icon.svg"><link rel="license" href="credits.txt"><link rel="preload" href="percussion-86c628de8a.bin" as="fetch" crossorigin><link rel="preload" href="bravura-cdf0f893ee.otf" as="font" type="font/otf" crossorigin></head>
 <body>
 <main>
  <section id="theatre">
@@ -781,7 +806,7 @@ return resolveLanguage()})()</script><meta name="description" content="Play the 
   <div id="rebuke" hidden></div>
   <button id="next-entry" hidden>Next entry <kbd>N</kbd></button>
   <button id="quick" class="cue-card" hidden></button>
-  <div id="difficulty" hidden role="group" aria-label="Playing mode"><button data-easy="0">Standard</button><button data-easy="1">Easy</button></div>
+  <div id="difficulty" hidden role="group" aria-label="Playing mode"><button data-easy="0">Standard</button><button data-easy="1">Easy</button><button data-easy="2" hidden>XEasy</button></div>
   <button id="switch" hidden>Auto view <kbd>V</kbd></button>
   <div id="chord" hidden></div>
   <div id="feedback" role="status"><strong></strong><span></span></div>
@@ -877,4 +902,4 @@ return resolveLanguage()})()</script><meta name="description" content="Play the 
     reload.onclick=()=>location.reload()
     loading.replaceChildren(reload)
   })
-})("back-row-c8f071fd65.js","bravura-cdf0f893ee.otf",{"coda-59721b1ec5.mp3":3081403,"mahler1-60b8988d8f.mp3":1569226,"mahler2-60a350815d.mp3":1690852,"rondo-3ebdc3aa64.mp3":2135352,"ii-a-100-777d867bf7.mp3":7574673,"ii-b-100-8ba68ed196.mp3":4605491,"ii-c-100-de9f1c7c44.mp3":7624201,"strauss-a4267bace0.mp3":5849964,"bolero-1-25bf93f62f.mp3":5593546,"bolero-2-ae8b2b4e08.mp3":5473801,"bolero-3-6043da755e.mp3":5473801,"bolero-4-35cafb4238.mp3":4153468,"grieg-255fdba3a4.mp3":3246915,"cannon-232253bd7a.mp3":4860028,"mars-1-1024ebfe93.mp3":3099584,"mars-2-8b89bc58d5.mp3":3651290,"mars-3-34386935d8.mp3":4207385,"resurrection-fe5cac7edd.mp3":3475120,"fafner-1-192d260334.mp3":2640038,"fafner-2-7e87917280.mp3":3354748,"fafner-3-63bca0c6f8.mp3":2394278,"alpine-c27004dd42.mp3":5652479,"beethoven-1541b447a6.mp3":2959150,"percussion-675ff08b1c.bin":3491372,"bravura-cdf0f893ee.otf":889228})</script></body></html>
+})("back-row-5dfc5c6831.js","bravura-cdf0f893ee.otf",{"coda-59721b1ec5.mp3":3081403,"mahler1-60b8988d8f.mp3":1569226,"mahler2-60a350815d.mp3":1690852,"rondo-3ebdc3aa64.mp3":2135352,"ii-a-100-777d867bf7.mp3":7574673,"ii-b-100-8ba68ed196.mp3":4605491,"ii-c-100-de9f1c7c44.mp3":7624201,"strauss-a4267bace0.mp3":5849964,"bolero-1-25bf93f62f.mp3":5593546,"bolero-2-ae8b2b4e08.mp3":5473801,"bolero-3-6043da755e.mp3":5473801,"bolero-4-35cafb4238.mp3":4153468,"grieg-255fdba3a4.mp3":3246915,"cannon-232253bd7a.mp3":4860028,"mars-1-1024ebfe93.mp3":3099584,"mars-2-8b89bc58d5.mp3":3651290,"mars-3-34386935d8.mp3":4207385,"resurrection-fe5cac7edd.mp3":3475120,"fafner-1-192d260334.mp3":2640038,"fafner-2-7e87917280.mp3":3354748,"fafner-3-63bca0c6f8.mp3":2394278,"alpine-c27004dd42.mp3":5652479,"beethoven-1541b447a6.mp3":2959150,"fireworks-9423063b0e.mp3":2796146,"military-2191c46223.mp3":2734706,"scaffold-ba1edc7b72.mp3":2698343,"trepak-f40ff0581f.mp3":1490859,"mer-aa96ff3c71.mp3":2301491,"seraglio-2afd5383d0.mp3":2572955,"carmen-6171a17554.mp3":3407411,"alborada-7ad61e780e.mp3":1739754,"newworld-2ea09d8121.mp3":2265755,"percussion-86c628de8a.bin":3995730,"bravura-cdf0f893ee.otf":889228})</script></body></html>
